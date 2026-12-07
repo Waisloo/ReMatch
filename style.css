@@ -1,0 +1,390 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border-radius: 15px; /* arrondi des bords */
+    object-fit: cover;
+    cursor: pointer;
+}
+
+header input {
+    width: 40%;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+/* GALERIE */
+.gallery {
+    column-count: 4;
+    column-gap: 15px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    overflow: hidden;
+    break-inside: avoid;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card p {
+    padding: 10px;
+}
+
+.card {
+    position: relative;
+}
+
+.save-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #ff3636;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: none;
+}
+
+.card:hover .save-btn {
+    display: block;
+}
+
+.login-btn {
+    background: linear-gradient(135deg, #b65050, #ff5f5f);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    color: rgb(255, 115, 115);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.saved-link {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+    margin-right: 20px;
+}
+
+.dark-btn {
+    border: none;
+    background: #eee;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* MODE SOMBRE */
+
+body.dark {
+    background-color: #121212;
+    color: rgb(128, 128, 128);
+}
+
+body.dark header {
+    background-color: #1e1e1e;
+}
+
+body.dark .card {
+    background-color: #1e1e1e;
+}
+
+body.dark .saved-link {
+    color: rgb(128, 128, 128);
+}
+
+.like-container {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.card {
+    position: relative;
+}
+
+body.dark .like-container {
+    background: #333;
+}
+
+.delete-btn {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.profile-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.profile-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.profile-card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    background: rgb(255, 255, 255);
+    color: white;
+    cursor: pointer;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.left-section,
+.center-section,
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-btn {
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    background: #f0f0f0;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-btn:hover {
+    background: #e0e0e0;
+    transform: scale(1.05);
+}
+
+.login-style {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+}
+
+body.dark .main-header {
+    background: #1e1e1e;
+}
+
+body.dark .nav-btn {
+    background: #333;
+    color: white;
+}
+
+body.dark .nav-btn:hover {
+    background: #444;
+}
+
+.download-btn {
+    position: absolute;
+    top: 50px;
+    right: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: none;
+}
+
+.card:hover .download-btn {
+    display: block;
+}
+
+.download-btn {
+    position: absolute;
+    top: 12px;
+    right: 350px; /* décalé à côté du bouton Enregistrer */
+    background: #333;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.card:hover .download-btn {
+    background: #444;
+}
+
+.center-section {
+    flex: 1; /* prend tout l’espace restant */
+    display: flex;
+    justify-content: center;
+}
+
+#search {
+    width: 80%; /* barre large */
+    max-width: 600px;
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* HEADER GENERAL */
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Sections du header */
+.left-section, .center-section, .right-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.left-section .logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* BARRE DE RECHERCHE */
+.center-section {
+    flex: 1; /* occupe tout l'espace entre logo et boutons */
+    justify-content: center;
+}
+
+#search {
+    width: 80%;
+    max-width: 600px;
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* BOUTONS DROITE */
+.nav-btn {
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 25px;
+    background: #f0f0f0;
+    color: #333;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #e0e0e0;
+    transform: scale(1.05);
+}
+
+.login-style {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+}
+
+/* MODE SOMBRE */
+body.dark .main-header {
+    background: #1e1e1e;
+}
+
+body.dark .nav-btn {
+    background: #333;
+    color: white;
+}
+
+body.dark .nav-btn:hover {
+    background: #444;
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 768px) {
+    .center-section {
+        display: none; /* barre de recherche cachée sur petit écran */
+    }
+
+    .main-header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .right-section {
+        gap: 10px;
+    }
+}
